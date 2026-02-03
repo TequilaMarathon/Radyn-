@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projekt: Radyně</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pannellum@2.5.6/build/pannellum.css"/>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/pannellum@2.5.6/build/pannellum.js"></script>
+</head>
+<body>
+
+<nav id="main-nav">
+    <div class="nav-container">
+        <a href="#" class="brand">3D_RADYNE<span>.proj</span></a>
+        <ul class="nav-menu">
+            <li><a href="#intro" class="nav-link">Start</a></li>
+            <li><a href="#about" class="nav-link">Info</a></li>
+            <li><a href="#tour" class="nav-link">360° Prohlídka</a></li>
+            <li><a href="#gallery" class="nav-link">Galerie</a></li>
+            <li><a href="#location" class="nav-link">Mapa</a></li>
+        </ul>
+    </div>
+</nav>
+
+<header id="intro" class="hero-section">
+    <div class="overlay"></div>
+    <div class="hero-text">
+        <span class="subtitle">Historická rekonstrukce</span>
+        <h1>HRAD RADYNĚ</h1>
+        <p>Virtuální průzkum / 3D Sken / Panorama</p>
+        <a href="#tour" class="cta-button">Spustit prohlídku</a>
+    </div>
+</header>
+
+<main>
+   <section id="about" class="section-dark">
+        <div class="container">
+            <div class="section-header">
+                <h2>01 / Informace o objektu</h2>
+                <div class="line"></div>
+            </div>
+
+            <div class="info-layout">
+                
+                <div class="info-col">
+                    <article class="card">
+                        <h3>Technická specifikace</h3>
+                        <ul class="tech-list">
+                            <li><span>Název:</span> Hrad Radyně</li>
+                            <li><span>Původní název:</span> Karlskrone</li>
+                            <li><span>Založení:</span> 1356 (Karel IV.)</li>
+                            <li><span>Typ:</span> Výšinný hrad, bergfritový</li>
+                            <li><span>Nadmořská výška:</span> 567 m n. m.</li>
+                            <li><span>Poloha:</span> Starý Plzenec</li>
+                        </ul>
+                    </article>
+                    
+                    <article class="card">
+                        <h3>Zajímavosti</h3>
+                        <p>
+                            Radyně je nejvýše položeným hradem v západních Čechách. 
+                            Svým půdorysem (dvě věže sevřené palácem) je "dvojčetem" šumavského hradu Kašperk.
+                        </p>
+                    </article>
+                </div>
+
+                <div class="info-col text-content">
+                    <h3>Historický kontext</h3>
+                    <p>
+                        Královský hrad nechal vybudovat český král a císař římský <strong>Karel IV.</strong> 
+                        ve 2. polovině 14. století pod názvem <em>Karlskrone</em> (Karlova koruna). 
+                        V českém prostředí se však tento název neujal a hrad převzal jméno kopce – Radyně.
+                    </p>
+                    <p>
+                        Účelem hradu byla ostraha zemské stezky z Norimberka do Prahy. 
+                        Po smrti Karla IV. (1378) hrad ztrácel na významu. V roce 1536 vyhořel 
+                        a v polovině 16. století se již uvádí jako pustý.
+                    </p>
+                    <br>
+                    <h3>Legenda: Radouš</h3>
+                    <div class="legend-box">
+                        <p>
+                            <strong>Obávaný hradní pán:</strong> Podle pověsti hrad založil zeman Radouš, 
+                            muž s oslíma ušima a kančími zuby. Byl krutý a své manželky i znetvořené potomky nechal zabíjet.
+                            Nakonec do hradní věže udeřil blesk a Radouše si odnesl čert, zatímco hrad se propadl do země.
+                            Dnes prý hlídá poklady ukryté v ruinách.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <section id="tour" class="section-grey">
+        <div class="container">
+            <div class="section-header">
+                <h2>02 / Virtuální prohlídka</h2>
+                <div class="line"></div>
+            </div>
+            
+            <div class="tour-interface">
+                <div id="panorama" class="panorama-window"></div>
+                
+                <div class="tour-controls">
+                    <h3>Lokace skenování</h3>
+                    <div class="location-buttons">
+                        <button class="loc-btn active" onclick="switchScene(0)">1. Severozápadní strana</button>
+                        <button class="loc-btn" onclick="switchScene(1)">2. Západní strana</button>
+                        <button class="loc-btn" onclick="switchScene(2)">3. Jihozápadní strana</button>
+                        <button class="loc-btn" onclick="switchScene(3)">4. Jihovýchodní strana</button>
+                        <button class="loc-btn" onclick="switchScene(4)">5. Pohled z pařezu</button>
+                        <button class="loc-btn" onclick="switchScene(5)">6. Vstup na lávku</button>
+                        <button class="loc-btn" onclick="switchScene(6)">7. Lávka</button>
+                        <button class="loc-btn" onclick="switchScene(7)">8. Vnitřní pohled</button>
+                    </div>
+                    <p class="tour-note">Pro pohyb v modelu použijte myš nebo dotyk.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="section-dark">
+        <div class="container">
+            <div class="section-header">
+                <h2>03 / Dokumentace</h2>
+                <div class="line"></div>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item large">
+                    <img src="pudorys.jpg" alt="Půdorys hradu Radyně">
+                    <div class="caption">Historický půdorys areálu</div>
+                </div>
+
+                <div class="gallery-item">
+                     <img src="kresba.jpg" alt="Dobová rekonstrukce">
+                     <div class="caption">Dobová rekonstrukce hradu</div>
+                </div>
+                
+                <div class="gallery-item">
+                     <img src="vnitrek.jpg" alt="Interiér paláce">
+                     <div class="caption">Interiér paláce od západu</div>
+                </div>
+                
+                <div class="gallery-item">
+                     <img src="okna.jpg" alt="Trojice okének">
+                     <div class="caption">Trojice okének roubené komory</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="location" class="section-grey">
+        <div class="container">
+            <div class="section-header">
+                <h2>04 / Lokalizace</h2>
+                <div class="line"></div>
+            </div>
+            <div class="map-frame">
+                <iframe src="https://mapy.com/s/humucufafe" width="100%" height="500" style="border:none;"></iframe>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <div class="footer-content">
+        <p>&copy; 2026 Projekt Radyně</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
